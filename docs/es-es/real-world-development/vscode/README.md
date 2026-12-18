@@ -1,6 +1,7 @@
 ---
 slug: es-es/real-world-development/vscode
-title: "VS Code"
+title: "Visual Studio Code"
+description: "Explora el modo agente de GitHub Copilot en Visual Studio Code, el uso de MCP y los agentes personalizados para crear y revisar funcionalidades."
 authors:
   - geektrainer
 lastUpdated: 2026-06-30
